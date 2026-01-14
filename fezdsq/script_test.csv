@@ -1,0 +1,4 @@
+ID,Cas de test,Précondition,Données de test,Étapes,Résultat attendu,Priorité,Statut
+TC01,Connexion réussie,Utilisateur actif existant,"email=test@example.com; mot_de_passe=Test123!","1. Ouvrir la page de connexion | 2. Saisir email et mot de passe valides | 3. Cliquer sur ""Connexion""",L'utilisateur accède au tableau de bord,Haute,Non exécuté
+TC02,Connexion refusée (mot de passe erroné),Utilisateur actif existant,"email=test@example.com; mot_de_passe=BadPass","1. Ouvrir la page de connexion | 2. Saisir email valide et mot de passe erroné | 3. Cliquer sur ""Connexion""",Un message d'erreur indique que les identifiants sont invalides,Moyenne,Non exécuté
+TC03,Réinitialisation mot de passe,L'utilisateur connaît son email,"email=test@example.com","1. Ouvrir ""Mot de passe oublié"" | 2. Saisir l'email | 3. Soumettre la demande",Un email de réinitialisation est envoyé,Moyenne,Non exécuté
